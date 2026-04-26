@@ -1,5 +1,5 @@
 
-var rootweb = "https://jamilsoft.com.ng/wb/" ;
+var rootweb = "https://jamilsoft.rf.gd/wb/" ;
 
 /*"http://localhost/wb/" */
 
